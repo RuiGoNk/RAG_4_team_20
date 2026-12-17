@@ -1,0 +1,35 @@
+# секреты — НИКОГДА
+.env
+.env.local
+
+# окружение
+.venv/
+venv/
+env/
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# служебное
+/_archive/
+/log/
+*.bak
+*.bak[0-9]*
+agent.py.bak*
+
+# результаты прогонов (воспроизводимы скриптами)
+/out/
+
+# индекс и корпус task1 — НЕ игнорируем, нужны для запуска
+
+# генерируемое и внутреннее
+answers_review.txt
+show_wiki.py
+tokens.py
+scripts_dev/patch_select*.py
+scripts_dev/stage1_eval.py
+README_КАК_РАБОТАТЬ.md
+СОСТОЯНИЕ_ЧАСТИ_3.md
+.env.example.py
